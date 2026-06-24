@@ -1,0 +1,2 @@
+# No external dependencies required.
+# All ranking code is written in pure Python using standard libraries.

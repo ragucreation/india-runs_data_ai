@@ -1,0 +1,72 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Mirroring portal submission metadata.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "team_antigravity"
+
+primary_contact:
+  name: "Antigravity AI"
+  email: "antigravity@example.com"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Antigravity Code Assistant"
+    email: "antigravity@example.com"
+    role: "Lead Developer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/antigravity/redrob-ranker"
+
+sandbox_link: "https://huggingface.co/spaces/antigravity/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_antigravity.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Windows PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12.0"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Gemini for architecture planning, code writing, and anomaly analysis.
+  Standard Python standard libraries were used to construct the ranking logic.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  A fast, rule-based screening and scoring pipeline that filters out honeypots 
+  (skill anomalies and timeline inconsistencies) and ranks candidates on Title 
+  relevance, YOE, Location, Career History (penalizing consulting-only roles), 
+  Skills, and active behavioral signals. Written in pure Python for high portability 
+  and running in under 3 seconds.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

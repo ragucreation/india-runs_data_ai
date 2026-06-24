@@ -1,0 +1,15 @@
+# Hackathon dataset (large files)
+candidates.jsonl
+candidates.jsonl.gz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local IDEs
+.vscode/
+.idea/
+.gemini/
+antigravity-ide/

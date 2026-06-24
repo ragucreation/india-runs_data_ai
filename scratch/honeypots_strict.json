@@ -1,0 +1,3138 @@
+[
+  {
+    "id": "CAND_0000435",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Pooja Mishra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0000444",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Vikram Mukherjee",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0001185",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Aadhya Krishnan",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0001363",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Arnav Nair",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0001457",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarohi Ghosh",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0002334",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Naina Verma",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0002648",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Kabir Mukherjee",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0002715",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aryan Sen",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0002731",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Neha Kumar",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0002928",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anil Naidu",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0003075",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Pari Malhotra",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0003159",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Manish Chopra",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0003225",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Dev Desai",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0003393",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Priya Agarwal",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0003512",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vivaan Goyal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0003929",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Riya Chowdary",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0004027",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Mira Trivedi",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0004103",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rahul Sharma",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0004452",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Aditya Mukherjee",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0004611",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Arnav Dutta",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0004840",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Tanya Desai",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0005275",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sanjay Malhotra",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0005281",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Om Desai",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0005316",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Om Patel",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0005321",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pranav Chopra",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0005336",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Ayaan Reddy",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0005415",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Yash Khanna",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0005434",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Amit Bose",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0005441",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Ishaan Kapoor",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0005838",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Ayaan Gupta",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0005862",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Yash Goyal",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0005872",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Kumar",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0005932",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Naina Khanna",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0006170",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ira Sen",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0006904",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anika Hegde",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0007528",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Kavya Joshi",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0007938",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Pooja Arora",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0008080",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Arjun Iyer",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0008189",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Manish Dutta",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0008365",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Sunil Joshi",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0008415",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Siya Saxena",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0009172",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Divya Banerjee",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0009345",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Dev Shah",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0009406",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Kiara Mishra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0009434",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Shreya Iyengar",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0009549",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Krishna Iyengar",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0009751",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Avni Reddy",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0010127",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anjali Malhotra",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0010140",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vihaan Rao",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0010325",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Amit Arora",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0010935",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Myra Krishnan",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0010971",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Riya Sethi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0011168",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Siya Chopra",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0011172",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Diya Sharma",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0011714",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Krishna Verma",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0011962",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Dhruv Rao",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0012183",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ayaan Tiwari",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0012489",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Shreya Hegde",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0012700",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Deepak Desai",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0012895",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Krishna Hegde",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0012979",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Rajesh Menon",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0013373",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aarav Agarwal",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0013431",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Shreya Banerjee",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0013916",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Arjun Bhatia",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0014186",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Aisha Malhotra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0014195",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sneha Gupta",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0014212",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Sai Agarwal",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0015349",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Shaurya Dalal",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0015599",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Mishra",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0016399",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anika Nair",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0016770",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Zara Mehta",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0016798",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Ritu Mukherjee",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0016844",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Tanya Bhatia",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0016974",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anika Chowdary",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0017540",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Meera Iyer",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0017548",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anjali Iyengar",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0017660",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Diya Mishra",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0018022",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Kiara Pandey",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0018256",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Karan Saxena",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0018508",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Rajesh Krishnan",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0018809",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Tanvi Patel",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0019007",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aisha Chopra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0019209",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Arjun Sen",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0019603",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Arjun Gupta",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0019668",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Kavya Mishra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0019852",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Rohan Pandey",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0019983",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aadhya Bansal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0020098",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Om Arora",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0020682",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Naina Mehta",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0021058",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Tanya Chatterjee",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0021333",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aditya Menon",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0021451",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Dhruv Verma",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0021592",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Arjun Sethi",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0021926",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Anil Pandey",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0021943",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Divya Sen",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0022712",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Krishna Chopra",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0022986",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Shreya Gupta",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0023569",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aanya Arora",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0023652",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Pooja Nair",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0024023",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Suresh Nair",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0024575",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Yash Pandey",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0024735",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Ritu Mishra",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0024970",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Kavya Khanna",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0025020",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Rajesh Kapoor",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0025267",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Priya Desai",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0025399",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Saanvi Banerjee",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0025635",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Om Chowdary",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0025937",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Sunil Kumar",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0025999",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Ishaan Goyal",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0026399",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Riya Mehta",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0026706",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Sai Naidu",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0026710",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Advaith Shah",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0027399",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Diya Reddy",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0027746",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Sanjay Sharma",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0027827",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vivaan Kumar",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0028039",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Atharv Krishnan",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0028178",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aryan Singh",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0028408",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Sanjay Dalal",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0028477",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Aadhya Naidu",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0028702",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Krishna Bhatia",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0029072",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vivaan Patel",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0029231",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ela Malhotra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0029329",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Karan Shah",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0029681",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Vivaan Chatterjee",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0030028",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarohi Agarwal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0030158",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Suresh Hegde",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0030361",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Shaurya Singh",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0031957",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Vihaan Mehta",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0032679",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Tanvi Patel",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0033696",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anjali Agarwal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0033847",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Amit Trivedi",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0033903",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Dhruv Kumar",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0033964",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aanya Kapoor",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0034207",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Dhruv Sen",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0034726",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Atharv Krishnan",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0034769",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Pranav Verma",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0035162",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Suresh Menon",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0035526",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Saanvi Joshi",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0036109",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Rohan Sharma",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0036327",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Pranav Sethi",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0037148",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Rahul Singh",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0037171",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Dev Banerjee",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0037263",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Advaith Mishra",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0037660",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Jay Chopra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0038196",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Jay Iyer",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0038254",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anjali Dalal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0038318",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Ela Reddy",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0038360",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vivaan Dalal",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0038433",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ira Trivedi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0038772",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ayaan Joshi",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0039562",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Kabir Kumar",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0040380",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Manish Rao",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0040789",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Vivaan Mishra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0040807",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Myra Rao",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0040895",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Nikhil Krishnan",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0041241",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Naina Shetty",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0041878",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Anika Naidu",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0041952",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Rahul Ghosh",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0042352",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Shreya Banerjee",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0042571",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Myra Krishnan",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0042618",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Manish Iyer",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0042635",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rohan Khanna",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0042680",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Naina Pillai",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0042748",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Myra Sen",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0042835",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Myra Pandey",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0042967",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Tanvi Hegde",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0043068",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Kabir Banerjee",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0043281",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anil Chowdary",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0043327",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Myra Mittal",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0043393",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Ela Trivedi",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0043830",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Ishaan Chatterjee",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0043930",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aanya Verma",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0044527",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ela Sen",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0044675",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Pooja Mukherjee",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0044766",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aisha Ghosh",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0046107",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Meera Chowdary",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0046410",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Zara Khanna",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0046512",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Meera Dalal",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0046519",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Siya Khanna",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0046612",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rahul Malhotra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0047147",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Dev Sharma",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0047230",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Priya Dalal",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0047750",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Myra Tiwari",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0047831",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aisha Ghosh",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0048088",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Priya Bhatia",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0048355",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Manish Naidu",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0048703",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Reyansh Naidu",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0048879",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ira Desai",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0049399",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Myra Sen",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0049578",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Dev Kapoor",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0049901",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aryan Patel",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0050027",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aarav Hegde",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0050267",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rajesh Shah",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0050359",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ishaan Patel",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0050977",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pranav Iyer",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0051018",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anjali Pandey",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0051582",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Arnav Chowdary",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0051628",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Vivaan Chopra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0051658",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Naina Pillai",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0051683",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Advaith Mukherjee",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0051731",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Krishna Patel",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0051917",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarav Ghosh",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0052295",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Deepak Malhotra",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0052379",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Jay Krishnan",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0052879",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sai Trivedi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0053126",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Sneha Tiwari",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0053233",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Suresh Malhotra",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0053748",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Pranav Verma",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0053857",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Dalal",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0054620",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Pooja Bose",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0054675",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Shaurya Tiwari",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0054737",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Karan Bose",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0056030",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Tanya Mehta",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0056180",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sunil Banerjee",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0056499",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Om Menon",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0056547",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Diya Patel",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0056639",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Tanvi Tiwari",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0056768",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Vihaan Iyer",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0056995",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Rahul Verma",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0057012",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Aarohi Kumar",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0057152",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Myra Bose",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0057373",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Jay Sethi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0058675",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aditya Arora",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0058893",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Iyengar",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0059716",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Jay Shah",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0060740",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarohi Mittal",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0061211",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Arjun Arora",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0061279",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Amit Mukherjee",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0061454",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Kiara Bose",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0061481",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Ayaan Rao",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0061661",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Shreya Dutta",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0061759",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Pari Chopra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0061973",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anjali Dalal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0062172",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Anjali Kapoor",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0062494",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Krishna Dalal",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0062848",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Yash Mittal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0062982",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Vivaan Iyer",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0063432",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Vikram Chopra",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0063687",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Jay Menon",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0063781",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aditya Krishnan",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0064186",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Atharv Gupta",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0064568",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Krishna Sen",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0064913",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Anika Mittal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0065554",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Rohan Nair",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0065760",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Dev Mukherjee",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0065849",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Deepak Mukherjee",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0065876",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Om Goyal",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0066148",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aarav Banerjee",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0066516",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Kabir Malhotra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0066528",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Vivaan Vora",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0066761",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sneha Joshi",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0066863",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarohi Trivedi",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0067190",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Pari Tiwari",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0067402",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ira Goyal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0067714",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Jay Mishra",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0067797",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Rohan Malhotra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0068192",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Deepak Pillai",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0068290",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Naina Arora",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0068822",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Pari Verma",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0069082",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Ira Chopra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0069109",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Kavya Agarwal",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0069813",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aditya Gupta",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0069858",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Krishna Pandey",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0069944",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aryan Bose",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0070215",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Nisha Chopra",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0070404",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Ved Subramanian",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0070436",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Kabir Pillai",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0070711",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Aarav Goyal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0071322",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Tanvi Khanna",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0071586",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Anjali Trivedi",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0071656",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Priya Iyer",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0071822",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Kiara Mishra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0071882",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Advaith Chopra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0072377",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Meera Mishra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0072920",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Sunil Dalal",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0072939",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Aanya Arora",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0072987",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Riya Iyer",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0073179",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Anika Khanna",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0073240",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Jay Sen",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0073432",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ananya Nair",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0073475",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Vivaan Tiwari",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0073704",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Rahul Naidu",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0073811",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Kabir Sethi",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0074411",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Ayaan Kumar",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0074493",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aarav Desai",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0074744",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ishaan Mukherjee",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0074866",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anjali Hegde",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0074969",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Aisha Bose",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0075008",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Rajesh Hegde",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0075055",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Rohan Reddy",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0075144",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Shaurya Sethi",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0075272",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pari Joshi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0075313",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pranav Arora",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0075762",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Ela Arora",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0075803",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Nisha Iyer",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0075969",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Jay Krishnan",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0076205",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Ishaan Chatterjee",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0076340",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Zara Tiwari",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0076791",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Kiara Sethi",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0077014",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Nisha Sethi",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0077286",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aditya Agarwal",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0077420",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Siya Goyal",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0077435",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Aanya Reddy",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0077603",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Rohan Dutta",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0077662",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rohan Bansal",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0077745",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Arnav Patel",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0077800",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Nikhil Joshi",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0078372",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Neha Vora",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0078630",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Karan Nair",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0079057",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ira Bhatia",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0079128",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Neha Menon",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0079156",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Mira Naidu",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0079502",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Tanya Mehta",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0079668",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Atharv Saxena",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0079880",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Nisha Banerjee",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0080384",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Diya Pillai",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0080387",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Ishaan Singh",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0080948",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Ira Kumar",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0081085",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Rahul Menon",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0081210",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anil Kapoor",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0081399",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Sneha Chopra",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0082071",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Vikram Banerjee",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0082132",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Mira Naidu",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0082596",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Arjun Trivedi",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0083342",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Om Mittal",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0083539",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ayaan Pillai",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0084502",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Ananya Banerjee",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0084764",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Arnav Trivedi",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0084812",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pranav Agarwal",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0084904",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Yash Trivedi",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0085151",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aarohi Vora",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0085212",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Myra Kumar",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0086059",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aisha Bansal",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0086274",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ayaan Chowdary",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0086380",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Atharv Naidu",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0087398",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Priya Singh",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0087415",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rahul Joshi",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0087447",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anjali Shah",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0087565",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Jay Trivedi",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0087974",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Anika Shetty",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0088036",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Anil Menon",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0088087",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Suresh Chatterjee",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0088286",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Jay Malhotra",
+    "title": "Customer Support"
+  },
+  {
+    "id": "CAND_0088657",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Krishna Sethi",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0089021",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Suresh Chowdary",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0089138",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Ishaan Ghosh",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0089151",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aditya Ghosh",
+    "title": "Mechanical Engineer"
+  },
+  {
+    "id": "CAND_0089777",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Arjun Rao",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0089787",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Sanjay Subramanian",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0089934",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Sneha Nair",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0090501",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Divya Krishnan",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0090836",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Pranav Menon",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0091289",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Rajesh Trivedi",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0091889",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Sai Shah",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0092060",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Ananya Dutta",
+    "title": "Content Writer"
+  },
+  {
+    "id": "CAND_0092316",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Zara Nair",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0092701",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Myra Chowdary",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0092814",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Sneha Sen",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0092893",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Siya Mukherjee",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0093073",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Vihaan Verma",
+    "title": "Operations Manager"
+  },
+  {
+    "id": "CAND_0093764",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Naina Naidu",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0094027",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Divya Pandey",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0094309",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Vivaan Rao",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0094388",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Pillai",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0094499",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Zara Kapoor",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0094509",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Karan Bansal",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0094820",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Aryan Bansal",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0095155",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Advik Mishra",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0095202",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Reyansh Nair",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0095695",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Vikram Nair",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0095816",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Rohan Reddy",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0096216",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Pranav Bansal",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0096769",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Advaith Dalal",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0096920",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Shaurya Tiwari",
+    "title": "Civil Engineer"
+  },
+  {
+    "id": "CAND_0096938",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Karan Bansal",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0097195",
+    "reasons": [
+      "Started working in 2012 but started college in 2019 (gap of 7 years)"
+    ],
+    "name": "Aanya Vora",
+    "title": "Business Analyst"
+  },
+  {
+    "id": "CAND_0097548",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Kabir Bhatia",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0097638",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Aanya Bose",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0097806",
+    "reasons": [
+      "Started working in 2011 but started college in 2017 (gap of 6 years)"
+    ],
+    "name": "Aarohi Sharma",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0097849",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Deepak Mittal",
+    "title": "HR Manager"
+  },
+  {
+    "id": "CAND_0098171",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Vikram Iyengar",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0098819",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Om Verma",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0098825",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Divya Dutta",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0099138",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Dhruv Trivedi",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0099141",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Advik Mittal",
+    "title": "Accountant"
+  },
+  {
+    "id": "CAND_0099247",
+    "reasons": [
+      "Started working in 2011 but started college in 2019 (gap of 8 years)"
+    ],
+    "name": "Om Menon",
+    "title": "Graphic Designer"
+  },
+  {
+    "id": "CAND_0099312",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Vihaan Verma",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0099322",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Suresh Subramanian",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0099391",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Vihaan Pillai",
+    "title": "Marketing Manager"
+  },
+  {
+    "id": "CAND_0099648",
+    "reasons": [
+      "Started working in 2012 but started college in 2018 (gap of 6 years)"
+    ],
+    "name": "Amit Sen",
+    "title": "Sales Executive"
+  },
+  {
+    "id": "CAND_0099649",
+    "reasons": [
+      "Started working in 2011 but started college in 2018 (gap of 7 years)"
+    ],
+    "name": "Advik Saxena",
+    "title": "Project Manager"
+  },
+  {
+    "id": "CAND_0099967",
+    "reasons": [
+      "Started working in 2013 but started college in 2019 (gap of 6 years)"
+    ],
+    "name": "Karan Joshi",
+    "title": "Marketing Manager"
+  }
+]
